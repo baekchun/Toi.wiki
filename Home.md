@@ -37,15 +37,12 @@ Baekchun Kim
 
 ### Week 1 - 2 (Due Feb. 20)
 
-1. Make sure pictures are analyzed properly -- computer vision stuff
+1. Explore around in OpenCV and familiarize ourselves.
 
-1. Make sure pictures actually show poop
+1. Process images properly to analyze only stools
 
-1. Figure out detection
-
-1. Base case
-
-1. Color
+1. Figure out base case for detection
+    1. Color
     1. Number of shapes
     1. Size
     1. Shape -- number of corners
@@ -58,3 +55,24 @@ Baekchun Kim
 ### Week 7 - 8 (Due Apr. 10)
 
 ### Week 9 - 10 (Due Apr. 24)
+
+1. BACKEND:
+    1. Language : Python
+    1. Web framework : Django REST framework
+    1. Databases : PostgreSQL
+    1. Deployment : Heroku 
+    1. Secure storage of user logins
+    1. Store each user’s history of stool
+    1. Use Python and Django as web framework
+    1. Use PostgreSQL for database
+    1. Implement computer vision algorithm to detect healthiness of stool
+    1. Data analytics of stool scores
+
+1. FRONTEND
+    1. Login page splash screen
+    1. Home page that has overall health score of user
+    1. Implement Firebase for login / realtime data storage
+
+
+
+
