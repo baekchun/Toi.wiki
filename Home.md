@@ -46,11 +46,25 @@ Baekchun Kim
     1. Number of shapes
     1. Size
     1. Shape -- number of corners
-    1. Extended feature
 
 ### Week 3 - 4 (Due Mar. 6)
+1. Continue base case for detection if incomplete.
+    1. Color
+    1. Number of shapes
+    1. Size
+    1. Shape -- number of corners
+
+1. White balance images
+
+1. Filter raw data to provide analytics.
+    1. Implement relationships of stools based on color, shape, size, etc.
+    1. Catalog detected stools based on healthiness
+    1. Create health score, based on analytics
 
 ### Week 5 - 6 (Due Mar. 27)
+1. Implement suggestions based on healthiness of stools
+
+1. 
 
 ### Week 7 - 8 (Due Apr. 10)
 
