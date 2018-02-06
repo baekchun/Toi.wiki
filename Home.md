@@ -63,29 +63,43 @@ Baekchun Kim
 
 ### Week 5 - 6 (Due Mar. 27)
 1. Implement suggestions based on healthiness of stools
+    1. Dietary suggestions
+    1. Warnings for health issues
 
-1. 
+1. Start working with hardware!
+    1. Take an Image with Raspberry Pi
+    1. Implement light / proximity sensor
+    1. Send image from Raspberry Pi to the backend
+    1. Design / prototype waterproof case and mount for the toilet
+    1. Get reimbursement on Raspberry Pi, filament, camera, sensor
 
 ### Week 7 - 8 (Due Apr. 10)
 
-### Week 9 - 10 (Due Apr. 24)
-
-1. BACKEND:
-    1. Language : Python
-    1. Web framework : Django REST framework
-    1. Databases : PostgreSQL
-    1. Deployment : Heroku 
+1. Implement backend.
+    1. Language: Python
+    1. Web framework: Django REST framework
+    1. Databases: PostgreSQL
+    1. Deployment: Heroku 
     1. Secure storage of user logins
     1. Store each user’s history of stool
     1. Use Python and Django as web framework
     1. Use PostgreSQL for database
-    1. Implement computer vision algorithm to detect healthiness of stool
-    1. Data analytics of stool scores
+    1. Implement computer vision algorithm created in previous weeks to detect healthiness of stool
+    1. Implement data analytics portion of stool scores from previous weeks
 
-1. FRONTEND
+1. Implement frontend.
     1. Login page splash screen
     1. Home page that has overall health score of user
     1. Implement Firebase for login / realtime data storage
+    1. Push notifications 
+
+### Week 9 - 10 (Due Apr. 24)
+
+1. Continuation of week 7-8 with building the app and infrastructure. Most, if not all, should be complete.
+
+1. Finishing touches! Polishing everything up.
+
+
 
 
 
