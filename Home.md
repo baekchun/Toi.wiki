@@ -86,12 +86,19 @@ Baekchun Kim
     1. Use PostgreSQL for database
     1. Implement computer vision algorithm created in previous weeks to detect healthiness of stool
     1. Implement data analytics portion of stool scores from previous weeks
+         1. Incorporate frequency of bowel movements to data
 
 1. Implement frontend.
     1. Login page splash screen
     1. Home page that has overall health score of user
     1. Implement Firebase for login / realtime data storage
-    1. Push notifications 
+    1. Push notifications for...
+         1. Change in frequency of bowel movements
+         1. Bad bowel movement
+    1. Analytics page which shows weekly, monthly, yearly, and overall data
+         1. Ability to select individual events and see more details
+    1. Summary page of each individual bowel movement
+    1. Settings page
 
 ### Week 9 - 10 (Due Apr. 24)
 
