@@ -47,6 +47,10 @@ Baekchun Kim
     1. Size
     1. Shape -- number of corners
 
+1. Create infrastructure for app
+
+1. Create login page
+
 ### Week 3 - 4 (Due Mar. 6)
 1. Continue base case for detection if incomplete.
     1. Color
@@ -60,6 +64,10 @@ Baekchun Kim
     1. Implement relationships of stools based on color, shape, size, etc.
     1. Catalog detected stools based on healthiness
     1. Create health score, based on analytics
+
+1. Functioning login page
+
+1. Functioning home screen
 
 ### Week 5 - 6 (Due Mar. 27)
 1. Implement suggestions based on healthiness of stools
